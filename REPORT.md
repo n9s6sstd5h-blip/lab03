@@ -216,29 +216,50 @@ x2 = 2.000000
 
 ---
 
-## 5. Состояние репозитория
+## 5. Публикация на GitHub
 
 ```bash
-git status --short
+git init -b main
+git add .
+git commit -m "complete lab03"
 ```
 
 **Листинг вывода:**
 ```text
- M CMakeLists.txt
- M solver_lib/solver.cpp
-?? .gitignore
-?? REPORT.md
-?? formatter_ex_lib/CMakeLists.txt
-?? formatter_lib/CMakeLists.txt
-?? hello_world_application/CMakeLists.txt
-?? solver_application/CMakeLists.txt
-?? solver_lib/CMakeLists.txt
+Initialized empty Git repository in /private/tmp/lab03-publish-13378/.git/
+[main (root-commit) 1384bc1] complete lab03
+ 19 files changed, 773 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 CMakeLists.txt
+ create mode 100644 LICENSE
+ create mode 100644 README.md
+ create mode 100644 REPORT.md
+ create mode 100644 formatter_ex_lib/CMakeLists.txt
+ create mode 100644 formatter_ex_lib/formatter_ex.cpp
+ create mode 100644 formatter_ex_lib/formatter_ex.h
+ create mode 100644 formatter_lib/CMakeLists.txt
+ create mode 100644 formatter_lib/formatter.cpp
+ create mode 100644 formatter_lib/formatter.h
+ create mode 100644 hello_world_application/CMakeLists.txt
+ create mode 100644 hello_world_application/hello_world.cpp
+ create mode 100644 preview.png
+ create mode 100644 solver_application/CMakeLists.txt
+ create mode 100644 solver_application/equation.cpp
+ create mode 100644 solver_lib/CMakeLists.txt
+ create mode 100644 solver_lib/solver.cpp
+ create mode 100644 solver_lib/solver.h
 ```
 
-Для отправки результата используется репозиторий:
+```bash
+git remote add origin https://github.com/n9s6sstd5h-blip/lab03.git
+git push -u origin main
+```
 
+**Листинг вывода:**
 ```text
-https://github.com/n9s6sstd5h-blip/lab03.git
+To https://github.com/n9s6sstd5h-blip/lab03.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
 ```
 
 ---
